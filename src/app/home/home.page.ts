@@ -9,11 +9,12 @@ import * as L from 'leaflet';
   selector: 'app-home',
   imports: [IonHeader, IonToolbar, IonTitle, IonContent, IonCard, IonCardHeader, IonCardTitle, IonCardContent, IonButton, IonItem, IonInput],
   template: `
-<ion-header><ion-toolbar color="primary"><ion-title>Ubicación y sensores</ion-title></ion-toolbar></ion-header>
-<ion-content>
+<ion-header><ion-toolbar color="primary"><ion-title>Ubicación y sensores</ion-title></ion-toolbar>
   @if (error()) {
-    <ion-card color="danger"><ion-card-content>{{ error() }}</ion-card-content></ion-card>
+    <ion-toolbar color="danger"><p style="margin: 8px 16px">{{ error() }}</p></ion-toolbar>
   }
+</ion-header>
+<ion-content>
   <ion-card>
     <ion-card-header><ion-card-title>Mi ubicación</ion-card-title></ion-card-header>
     <ion-card-content>
