@@ -1,0 +1,7 @@
+{
+  "name": "UbicacionRD",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
